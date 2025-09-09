@@ -1,0 +1,93 @@
+{
+  "total_trips": 18,
+  "avg_fare_by_city": [
+    {
+      "city": "Las Vegas",
+      "avg_fare": 26.0
+    },
+    {
+      "city": "Tallahassee",
+      "avg_fare": 15.5
+    },
+    {
+      "city": "Raleigh",
+      "avg_fare": 12.75
+    },
+    {
+      "city": "Los Angeles",
+      "avg_fare": 31.5
+    },
+    {
+      "city": "New York",
+      "avg_fare": 19.0
+    },
+    {
+      "city": "Phoenix",
+      "avg_fare": 14.75
+    },
+    {
+      "city": "San Francisco",
+      "avg_fare": 20.25
+    },
+    {
+      "city": "Charlotte",
+      "avg_fare": 16.25
+    },
+    {
+      "city": "Washington DC",
+      "avg_fare": 30.75
+    }
+  ],
+  "top_by_minutes": [
+    {
+      "city": "Los Angeles",
+      "minutes": 28,
+      "fare": 45.0
+    },
+    {
+      "city": "Washington DC",
+      "minutes": 30,
+      "fare": 35.0
+    },
+    {
+      "city": "Las Vegas",
+      "minutes": 16,
+      "fare": 32.0
+    },
+    {
+      "city": "San Francisco",
+      "minutes": 28,
+      "fare": 29.3
+    },
+    {
+      "city": "Tallahassee",
+      "minutes": 30,
+      "fare": 27.5
+    },
+    {
+      "city": "New York",
+      "minutes": 26,
+      "fare": 27.1
+    },
+    {
+      "city": "Washington DC",
+      "minutes": 25,
+      "fare": 26.5
+    },
+    {
+      "city": "Phoenix",
+      "minutes": 28,
+      "fare": 25.0
+    },
+    {
+      "city": "Las Vegas",
+      "minutes": 10,
+      "fare": 20.0
+    },
+    {
+      "city": "Charlotte",
+      "minutes": 21,
+      "fare": 20.0
+    }
+  ]
+}
